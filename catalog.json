@@ -64,6 +64,34 @@
         "الوحدة الثانية: الدافعية والسلوك"
       ],
       "updatedAt": "2026-11-21T21:19:21.126918Z"
+    },
+    {
+      "id": "learning-3",
+      "title": "أساسيات علم 3  ",
+      "description": "مصطلحات الذاكرة والدافعية التي بُني عليها هذا التطبيق",
+      "version": 1,
+      "url": "courses/learning-psychology.v1.json",
+      "emoji": "🧠",
+      "level": "مبتدئ",
+      "tags": [
+        "علم النفس",
+        "تعلم"
+      ],
+      "sortOrder": 2,
+      "stats": {
+        "units": 2,
+        "lessons": 4,
+        "items": 20,
+        "pages": 1,
+        "quiz": 2
+      },
+      "sizeBytes": 8459,
+      "sha256": "eadbda5d9462bc5a441ab307f98cbd73cac24f201902d654c0689339ed2ecb7f",
+      "units": [
+        "الوحدة الأولى: الذاكرة والتعلم",
+        "الوحدة الثانية: الدافعية والسلوك"
+      ],
+      "updatedAt": "2026-11-21T21:19:21.126918Z"
     }
   ]
 }
