@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T19:22:38+00:00",
+  "generatedAt": "2026-12-04T19:24:02+00:00",
   "courses": [
     {
       "id": "database-basics",
       "title": "أساسيات قواعد البيانات",
       "description": "كورس شامل في نظم إدارة قواعد البيانات: من المفاهيم والمعمارية ونموذج الكيانات والعلاقات، إلى النموذج العلائقي ولغة SQL والتطبيع والمعاملات والفهرسة",
       "version": 2,
-      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/f7b6ab11291bdb5ec4102a429ea9d5fa0db6ae38/courses/database-basics.json",
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/5c3100ef17a5026087f0257d9541b71a7f2b3f0e/courses/database-basics.json",
       "emoji": "🗄️",
       "level": "مبتدئ",
       "tags": [
@@ -35,14 +35,14 @@
         "الوحدة السابعة: المعاملات والتزامن والاسترجاع",
         "الوحدة الثامنة: التخزين والفهرسة"
       ],
-      "updatedAt": "2026-12-04T19:22:38+00:00"
+      "updatedAt": "2026-12-04T19:24:02+00:00"
     },
     {
       "id": "java-basics",
       "title": "أساسيات لغة جافا",
       "description": "مدخل إلى البرمجة ولغة جافا: منصتها وأنواع تطبيقاتها وإصداراتها وتاريخها وسماتها",
       "version": 1,
-      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/f7b6ab11291bdb5ec4102a429ea9d5fa0db6ae38/courses/java-basics.json",
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/5c3100ef17a5026087f0257d9541b71a7f2b3f0e/courses/java-basics.json",
       "emoji": "☕",
       "level": "مبتدئ",
       "tags": [
@@ -64,14 +64,14 @@
         "الوحدة الثانية: عالم جافا",
         "الوحدة الثالثة: سمات لغة جافا"
       ],
-      "updatedAt": "2026-12-04T19:22:38+00:00"
+      "updatedAt": "2026-12-04T19:24:02+00:00"
     },
     {
       "id": "learning-psychology",
       "title": "أساسيات علم النفس التعليمي",
       "description": "مصطلحات الذاكرة والدافعية التي بُني عليها هذا التطبيق",
       "version": 1,
-      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/f7b6ab11291bdb5ec4102a429ea9d5fa0db6ae38/courses/learning-psychology.json",
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/5c3100ef17a5026087f0257d9541b71a7f2b3f0e/courses/learning-psychology.json",
       "emoji": "🧠",
       "level": "مبتدئ",
       "tags": [
@@ -92,7 +92,7 @@
         "الوحدة الأولى: الذاكرة والتعلم",
         "الوحدة الثانية: الدافعية والسلوك"
       ],
-      "updatedAt": "2026-12-04T19:22:38+00:00"
+      "updatedAt": "2026-12-04T19:24:02+00:00"
     }
   ]
 }
