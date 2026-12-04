@@ -1,13 +1,48 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T19:21:52+00:00",
+  "generatedAt": "2026-12-04T19:22:38+00:00",
   "courses": [
+    {
+      "id": "database-basics",
+      "title": "أساسيات قواعد البيانات",
+      "description": "كورس شامل في نظم إدارة قواعد البيانات: من المفاهيم والمعمارية ونموذج الكيانات والعلاقات، إلى النموذج العلائقي ولغة SQL والتطبيع والمعاملات والفهرسة",
+      "version": 2,
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/f7b6ab11291bdb5ec4102a429ea9d5fa0db6ae38/courses/database-basics.json",
+      "emoji": "🗄️",
+      "level": "مبتدئ",
+      "tags": [
+        "برمجة",
+        "قواعد بيانات",
+        "SQL"
+      ],
+      "sortOrder": 1,
+      "stats": {
+        "units": 8,
+        "lessons": 27,
+        "items": 144,
+        "pages": 16,
+        "quiz": 16
+      },
+      "sizeBytes": 105040,
+      "sha256": "f13f0d0ab7973b8e293182f9f1dbbdf846f8a00b31876fa781e1d81e6ff62c78",
+      "units": [
+        "الوحدة الأولى: مدخل إلى قواعد البيانات",
+        "الوحدة الثانية: معمارية نظام قواعد البيانات",
+        "الوحدة الثالثة: نموذج الكيانات والعلاقات",
+        "الوحدة الرابعة: النموذج العلائقي",
+        "الوحدة الخامسة: لغة SQL",
+        "الوحدة السادسة: التصميم الجيد والتطبيع",
+        "الوحدة السابعة: المعاملات والتزامن والاسترجاع",
+        "الوحدة الثامنة: التخزين والفهرسة"
+      ],
+      "updatedAt": "2026-12-04T19:22:38+00:00"
+    },
     {
       "id": "java-basics",
       "title": "أساسيات لغة جافا",
       "description": "مدخل إلى البرمجة ولغة جافا: منصتها وأنواع تطبيقاتها وإصداراتها وتاريخها وسماتها",
       "version": 1,
-      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/9a48fee468f273863cffcd5256b79a09d5dee5f8/courses/java-basics.json",
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/f7b6ab11291bdb5ec4102a429ea9d5fa0db6ae38/courses/java-basics.json",
       "emoji": "☕",
       "level": "مبتدئ",
       "tags": [
@@ -29,7 +64,35 @@
         "الوحدة الثانية: عالم جافا",
         "الوحدة الثالثة: سمات لغة جافا"
       ],
-      "updatedAt": "2026-12-04T19:21:52+00:00"
+      "updatedAt": "2026-12-04T19:22:38+00:00"
+    },
+    {
+      "id": "learning-psychology",
+      "title": "أساسيات علم النفس التعليمي",
+      "description": "مصطلحات الذاكرة والدافعية التي بُني عليها هذا التطبيق",
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/f7b6ab11291bdb5ec4102a429ea9d5fa0db6ae38/courses/learning-psychology.json",
+      "emoji": "🧠",
+      "level": "مبتدئ",
+      "tags": [
+        "علم النفس",
+        "تعلم"
+      ],
+      "sortOrder": 3,
+      "stats": {
+        "units": 2,
+        "lessons": 4,
+        "items": 20,
+        "pages": 1,
+        "quiz": 2
+      },
+      "sizeBytes": 11678,
+      "sha256": "6fc7b8715d6e4dee021bac930d9f077ab22282f03920172764b20c92b04f721d",
+      "units": [
+        "الوحدة الأولى: الذاكرة والتعلم",
+        "الوحدة الثانية: الدافعية والسلوك"
+      ],
+      "updatedAt": "2026-12-04T19:22:38+00:00"
     }
   ]
 }
