@@ -1,5 +1,35 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T19:19:58+00:00",
-  "courses": []
+  "generatedAt": "2026-12-04T19:21:52+00:00",
+  "courses": [
+    {
+      "id": "java-basics",
+      "title": "أساسيات لغة جافا",
+      "description": "مدخل إلى البرمجة ولغة جافا: منصتها وأنواع تطبيقاتها وإصداراتها وتاريخها وسماتها",
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/9a48fee468f273863cffcd5256b79a09d5dee5f8/courses/java-basics.json",
+      "emoji": "☕",
+      "level": "مبتدئ",
+      "tags": [
+        "برمجة",
+        "جافا"
+      ],
+      "sortOrder": 2,
+      "stats": {
+        "units": 3,
+        "lessons": 7,
+        "items": 32,
+        "pages": 12,
+        "quiz": 22
+      },
+      "sizeBytes": 47973,
+      "sha256": "a24168932056f922dc8a6f0ef7e2c5a01464f726a421ac068e22409f02ac70f8",
+      "units": [
+        "الوحدة الأولى: مدخل إلى البرمجة وجافا",
+        "الوحدة الثانية: عالم جافا",
+        "الوحدة الثالثة: سمات لغة جافا"
+      ],
+      "updatedAt": "2026-12-04T19:21:52+00:00"
+    }
+  ]
 }
