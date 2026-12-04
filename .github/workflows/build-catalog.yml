@@ -1,1 +1,36 @@
+# يعيد بناء catalog.json تلقائياً كلما رُفع أو عُدّل أو حُذف ملف في courses/
+name: بناء فهرس الكورسات
 
+on:
+  push:
+    branches: [main]
+    paths: ["courses/**", "scripts/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-catalog
+  cancel-in-progress: false
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: التحقق من الكورسات وبناء الفهرس
+        run: python3 scripts/build_catalog.py
+
+      - name: حفظ الفهرس في المستودع
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json
+          if git diff --cached --quiet; then
+            echo "لا تغيير في الفهرس"
+          else
+            git commit -m "تحديث فهرس الكورسات"
+            git push
+          fi
