@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T23:06:23+00:00",
+  "generatedAt": "2026-12-09T23:11:37+00:00",
   "courses": [
     {
       "id": "database-basics",
       "title": "أساسيات قواعد البيانات",
       "description": "كورس شامل في نظم إدارة قواعد البيانات: من المفاهيم والمعمارية ونموذج الكيانات والعلاقات، إلى النموذج العلائقي ولغة SQL والتطبيع والمعاملات والفهرسة",
       "version": 2,
-      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/c8ff2fca4dc68852578e838ac794d1387ebe82e6/courses/database-basics.json",
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/c811734c829e1009b2481dd3e5fbbdacc07987f2/courses/database-basics.json",
       "emoji": "🗄️",
       "level": "مبتدئ",
       "tags": [
@@ -35,14 +35,14 @@
         "الوحدة السابعة: المعاملات والتزامن والاسترجاع",
         "الوحدة الثامنة: التخزين والفهرسة"
       ],
-      "updatedAt": "2026-12-09T23:06:23+00:00"
+      "updatedAt": "2026-12-09T23:11:37+00:00"
     },
     {
       "id": "java-basics",
       "title": "أساسيات لغة جافا",
       "description": "مدخل إلى البرمجة ولغة جافا: منصتها وأنواع تطبيقاتها وإصداراتها وتاريخها وسماتها",
       "version": 1,
-      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/c8ff2fca4dc68852578e838ac794d1387ebe82e6/courses/java-basics.json",
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/c811734c829e1009b2481dd3e5fbbdacc07987f2/courses/java-basics.json",
       "emoji": "☕",
       "level": "مبتدئ",
       "tags": [
@@ -64,14 +64,14 @@
         "الوحدة الثانية: عالم جافا",
         "الوحدة الثالثة: سمات لغة جافا"
       ],
-      "updatedAt": "2026-12-09T23:06:23+00:00"
+      "updatedAt": "2026-12-09T23:11:37+00:00"
     },
     {
       "id": "learning-psychology",
       "title": "أساسيات علم النفس التعليمي",
       "description": "مصطلحات الذاكرة والدافعية التي بُني عليها هذا التطبيق",
       "version": 1,
-      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/c8ff2fca4dc68852578e838ac794d1387ebe82e6/courses/learning-psychology.json",
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/c811734c829e1009b2481dd3e5fbbdacc07987f2/courses/learning-psychology.json",
       "emoji": "🧠",
       "level": "مبتدئ",
       "tags": [
@@ -92,14 +92,14 @@
         "الوحدة الأولى: الذاكرة والتعلم",
         "الوحدة الثانية: الدافعية والسلوك"
       ],
-      "updatedAt": "2026-12-09T23:06:23+00:00"
+      "updatedAt": "2026-12-09T23:11:37+00:00"
     },
     {
       "id": "english-letters",
       "title": "حروف اللغة الإنجليزية للأطفال",
       "description": "نتعرف على الحروف الإنجليزية الستة والعشرين: شكل الحرف الكبير والصغير، ونطقه، وكلمة لطيفة تبدأ به",
       "version": 1,
-      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/c8ff2fca4dc68852578e838ac794d1387ebe82e6/courses/english-letters.json",
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/c811734c829e1009b2481dd3e5fbbdacc07987f2/courses/english-letters.json",
       "emoji": "🔤",
       "level": "أطفال",
       "tags": [
@@ -122,42 +122,42 @@
         "الوحدة الثانية: من I إلى P",
         "الوحدة الثالثة: من Q إلى Z"
       ],
-      "updatedAt": "2026-12-09T23:06:23+00:00"
+      "updatedAt": "2026-12-09T23:11:37+00:00"
     },
     {
-  "id": "math-grade9-sd",
-  "title": "رياضيات الصف الثالث المتوسط",
-  "description": "الدالة، والأسس واللوغريثمات، والمعادلات الآنية، والدائرة، والتحليل، ومعادلات الدرجة الثانية، والإحصاء، والحجوم",
-  "version": 1,
-  "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/main/courses/math-grade9-sd.json",
-  "emoji": "📐",
-  "level": "الصف الثالث المتوسط",
-  "tags": [
-    "رياضيات",
-    "المنهج السوداني",
-    "الصف الثالث المتوسط"
-  ],
-  "sortOrder": 5,
-  "stats": {
-    "units": 8,
-    "lessons": 20,
-    "items": 85,
-    "pages": 37,
-    "quiz": 66
-  },
-  "sizeBytes": 112885,
-  "sha256": "1c2e7140b8705cd97f61512a2fbb3a3385d34eceaf820af9d090edd6d5c69e12",
-  "units": [
-    "الوحدة الأولى: الدالة (التطبيق)",
-    "الوحدة الثانية: الأسس واللوغريثمات",
-    "الوحدة الثالثة: المستوى الديكارتي والمعادلات الآنية",
-    "الوحدة الرابعة: الدائرة",
-    "الوحدة الخامسة: ضرب وتحليل المقادير الجبرية",
-    "الوحدة السادسة: معادلات الدرجة الثانية",
-    "الوحدة السابعة: الإحصاء",
-    "الوحدة الثامنة: الحجوم"
-  ],
-  "updatedAt": "2026-12-09T23:00:00+00:00"
-}
+      "id": "math-grade9-sd",
+      "title": "رياضيات الصف الثالث المتوسط",
+      "description": "الدالة، والأسس واللوغريثمات، والمعادلات الآنية، والدائرة، والتحليل، ومعادلات الدرجة الثانية، والإحصاء، والحجوم",
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/c811734c829e1009b2481dd3e5fbbdacc07987f2/courses/math-grade9-sd.json",
+      "emoji": "📐",
+      "level": "الصف الثالث المتوسط",
+      "tags": [
+        "رياضيات",
+        "المنهج السوداني",
+        "الصف الثالث المتوسط"
+      ],
+      "sortOrder": 5,
+      "stats": {
+        "units": 8,
+        "lessons": 20,
+        "items": 85,
+        "pages": 37,
+        "quiz": 66
+      },
+      "sizeBytes": 112886,
+      "sha256": "59b776952badeec3583bf1568585b60fbcd8fce67e7a2f2fe208e7499b51331b",
+      "units": [
+        "الوحدة الأولى: الدالة (التطبيق)",
+        "الوحدة الثانية: الأسس واللوغريثمات",
+        "الوحدة الثالثة: المستوى الديكارتي والمعادلات الآنية",
+        "الوحدة الرابعة: الدائرة",
+        "الوحدة الخامسة: ضرب وتحليل المقادير الجبرية",
+        "الوحدة السادسة: معادلات الدرجة الثانية",
+        "الوحدة السابعة: الإحصاء",
+        "الوحدة الثامنة: الحجوم"
+      ],
+      "updatedAt": "2026-12-09T23:11:37+00:00"
+    }
   ]
 }
