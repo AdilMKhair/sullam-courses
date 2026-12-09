@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T22:36:03+00:00",
+  "generatedAt": "2026-12-09T22:56:07+00:00",
   "courses": [
     {
       "id": "database-basics",
       "title": "أساسيات قواعد البيانات",
       "description": "كورس شامل في نظم إدارة قواعد البيانات: من المفاهيم والمعمارية ونموذج الكيانات والعلاقات، إلى النموذج العلائقي ولغة SQL والتطبيع والمعاملات والفهرسة",
       "version": 2,
-      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/df934f559c537e2baa48012a9e224cca51faeea9/courses/database-basics.json",
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/d44c4c61dee28eb9302d30ddeda97ccd402261c4/courses/database-basics.json",
       "emoji": "🗄️",
       "level": "مبتدئ",
       "tags": [
@@ -35,14 +35,14 @@
         "الوحدة السابعة: المعاملات والتزامن والاسترجاع",
         "الوحدة الثامنة: التخزين والفهرسة"
       ],
-      "updatedAt": "2026-12-09T22:36:03+00:00"
+      "updatedAt": "2026-12-09T22:56:07+00:00"
     },
     {
       "id": "java-basics",
       "title": "أساسيات لغة جافا",
       "description": "مدخل إلى البرمجة ولغة جافا: منصتها وأنواع تطبيقاتها وإصداراتها وتاريخها وسماتها",
       "version": 1,
-      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/df934f559c537e2baa48012a9e224cca51faeea9/courses/java-basics.json",
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/d44c4c61dee28eb9302d30ddeda97ccd402261c4/courses/java-basics.json",
       "emoji": "☕",
       "level": "مبتدئ",
       "tags": [
@@ -64,14 +64,14 @@
         "الوحدة الثانية: عالم جافا",
         "الوحدة الثالثة: سمات لغة جافا"
       ],
-      "updatedAt": "2026-12-09T22:36:03+00:00"
+      "updatedAt": "2026-12-09T22:56:07+00:00"
     },
     {
       "id": "learning-psychology",
       "title": "أساسيات علم النفس التعليمي",
       "description": "مصطلحات الذاكرة والدافعية التي بُني عليها هذا التطبيق",
       "version": 1,
-      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/df934f559c537e2baa48012a9e224cca51faeea9/courses/learning-psychology.json",
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/d44c4c61dee28eb9302d30ddeda97ccd402261c4/courses/learning-psychology.json",
       "emoji": "🧠",
       "level": "مبتدئ",
       "tags": [
@@ -92,14 +92,14 @@
         "الوحدة الأولى: الذاكرة والتعلم",
         "الوحدة الثانية: الدافعية والسلوك"
       ],
-      "updatedAt": "2026-12-09T22:36:03+00:00"
+      "updatedAt": "2026-12-09T22:56:07+00:00"
     },
     {
       "id": "english-letters",
       "title": "حروف اللغة الإنجليزية للأطفال",
       "description": "نتعرف على الحروف الإنجليزية الستة والعشرين: شكل الحرف الكبير والصغير، ونطقه، وكلمة لطيفة تبدأ به",
       "version": 1,
-      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/df934f559c537e2baa48012a9e224cca51faeea9/courses/english-letters.json",
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/d44c4c61dee28eb9302d30ddeda97ccd402261c4/courses/english-letters.json",
       "emoji": "🔤",
       "level": "أطفال",
       "tags": [
@@ -122,7 +122,7 @@
         "الوحدة الثانية: من I إلى P",
         "الوحدة الثالثة: من Q إلى Z"
       ],
-      "updatedAt": "2026-12-09T22:36:03+00:00"
+      "updatedAt": "2026-12-09T22:56:07+00:00"
     }
   ]
 }
