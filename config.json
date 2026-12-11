@@ -1,0 +1,66 @@
+{
+  "schema": 2,
+  "updatedAt": "2026-12-11T12:00:00Z",
+
+  "app": {
+    "enabled": true,
+    "checkSeconds": 300,
+    "disabled": {
+      "title": "التطبيق متوقف مؤقتاً",
+      "body": "نعمل على نسخة جديدة. سجّل لتصلك رسالة عند عودة التطبيق.",
+      "link": { "text": "سجّل الآن", "url": "https://example.com/register" }
+    },
+    "minVersion": "1.0.0",
+    "update": {
+      "title": "يلزم تحديث التطبيق",
+      "body": "هذه النسخة لم تعد مدعومة. حدّثها لتتابع التعلم.",
+      "link": { "text": "حدّث من Google Play", "url": "https://play.google.com/store/apps/details?id=com.example.sullam" }
+    }
+  },
+
+  "telemetry": {
+    "enabled": true,
+    "supabaseUrl": "https://kebpshahyztdimsvmdoa.supabase.co",
+    "publicKey": "sb_publishable_wKrzK8OqSIHyPi63v11P9Q_1PzBB0Uv",
+    "heartbeatSeconds": 60
+  },
+
+  "feed": {
+    "enabled": true,
+    "showOffline": false,
+    "items": [
+      {
+        "id": "welcome-2026-12",
+        "type": "announcement",
+        "placements": ["home", "inbox"],
+        "title": "أهلاً بك في سُلَّم 👋",
+        "body": "ابدأ بكورس الحروف الإنجليزية، وخصص خمس دقائق يومياً لتحافظ على سلسلتك.",
+        "cta": { "text": "ابدأ الآن", "route": "/courses/english-letters" },
+        "priority": 10,
+        "pinned": true
+      },
+      {
+        "id": "java-course-launch",
+        "type": "update",
+        "placements": ["home", "inbox"],
+        "title": "كورس جديد: أساسيات Java",
+        "body": "متاح الآن للتنزيل من شاشة الكورسات.",
+        "cta": { "text": "اعرض الكورس", "route": "/courses" },
+        "startAt": "2026-12-10T00:00:00Z",
+        "endAt": "2027-01-10T00:00:00Z",
+        "priority": 8
+      },
+      {
+        "id": "sponsor-acme-db",
+        "type": "sponsor",
+        "placements": ["summary"],
+        "courses": ["database-basics"],
+        "title": "كورس قواعد البيانات برعاية أكمي",
+        "body": "تدريب عملي على PostgreSQL بخصم 20% لمتعلمي سُلَّم.",
+        "cta": { "text": "اعرف أكثر", "url": "https://example.com/offer" },
+        "endAt": "2026-12-31T23:59:59Z",
+        "priority": 5
+      }
+    ]
+  }
+}
