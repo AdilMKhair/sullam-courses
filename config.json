@@ -29,6 +29,17 @@
     "enabled": true,
     "showOffline": false,
     "items": [
+       {
+        "id": "reg-premum",
+        "type": "announcement",
+        "placements": ["home", "inbox"],
+        "title": " الإشتراك في كورسات الشهادة",
+        "body": "متاح الاشتراك في الكورسات المدفوعة",
+        "cta": { "text": "اعرض الكورس", "route": "/courses" },
+        "startAt": "2026-12-10T00:00:00Z",
+        "endAt": "2027-01-10T00:00:00Z",
+        "priority": 8
+      },
       {
         "id": "welcome-2026-12",
         "type": "announcement",
