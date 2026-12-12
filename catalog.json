@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-12T09:29:22+00:00",
+  "generatedAt": "2026-12-12T09:35:47+00:00",
   "courses": [
     {
       "id": "database-basics",
       "title": "أساسيات قواعد البيانات",
       "description": "كورس شامل في نظم إدارة قواعد البيانات: من المفاهيم والمعمارية ونموذج الكيانات والعلاقات، إلى النموذج العلائقي ولغة SQL والتطبيع والمعاملات والفهرسة",
       "version": 2,
-      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/6a8975fa34f908a80319b35250c854875d395366/courses/database-basics.json",
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/f775c0b00c9e273819bd49c2a6217f6dafcc2abb/courses/database-basics.json",
       "emoji": "🗄️",
       "level": "مبتدئ",
       "tags": [
@@ -35,14 +35,14 @@
         "الوحدة السابعة: المعاملات والتزامن والاسترجاع",
         "الوحدة الثامنة: التخزين والفهرسة"
       ],
-      "updatedAt": "2026-12-12T09:29:22+00:00"
+      "updatedAt": "2026-12-12T09:35:47+00:00"
     },
     {
       "id": "java-basics",
       "title": "أساسيات لغة جافا",
       "description": "مدخل إلى البرمجة ولغة جافا: منصتها وأنواع تطبيقاتها وإصداراتها وتاريخها وسماتها",
       "version": 1,
-      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/6a8975fa34f908a80319b35250c854875d395366/courses/java-basics.json",
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/f775c0b00c9e273819bd49c2a6217f6dafcc2abb/courses/java-basics.json",
       "emoji": "☕",
       "level": "مبتدئ",
       "tags": [
@@ -64,14 +64,14 @@
         "الوحدة الثانية: عالم جافا",
         "الوحدة الثالثة: سمات لغة جافا"
       ],
-      "updatedAt": "2026-12-12T09:29:22+00:00"
+      "updatedAt": "2026-12-12T09:35:47+00:00"
     },
     {
       "id": "learning-psychology",
       "title": "أساسيات علم النفس التعليمي",
       "description": "مصطلحات الذاكرة والدافعية التي بُني عليها هذا التطبيق",
       "version": 1,
-      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/6a8975fa34f908a80319b35250c854875d395366/courses/learning-psychology.json",
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/f775c0b00c9e273819bd49c2a6217f6dafcc2abb/courses/learning-psychology.json",
       "emoji": "🧠",
       "level": "مبتدئ",
       "tags": [
@@ -92,14 +92,14 @@
         "الوحدة الأولى: الذاكرة والتعلم",
         "الوحدة الثانية: الدافعية والسلوك"
       ],
-      "updatedAt": "2026-12-12T09:29:22+00:00"
+      "updatedAt": "2026-12-12T09:35:47+00:00"
     },
     {
       "id": "english-letters",
       "title": "حروف اللغة الإنجليزية للأطفال",
       "description": "نتعرف على الحروف الإنجليزية الستة والعشرين: شكل الحرف الكبير والصغير، ونطقه، وكلمة لطيفة تبدأ به",
       "version": 1,
-      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/6a8975fa34f908a80319b35250c854875d395366/courses/english-letters.json",
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/f775c0b00c9e273819bd49c2a6217f6dafcc2abb/courses/english-letters.json",
       "emoji": "🔤",
       "level": "أطفال",
       "tags": [
@@ -122,14 +122,14 @@
         "الوحدة الثانية: من I إلى P",
         "الوحدة الثالثة: من Q إلى Z"
       ],
-      "updatedAt": "2026-12-12T09:29:22+00:00"
+      "updatedAt": "2026-12-12T09:35:47+00:00"
     },
     {
       "id": "math-grade9-sd",
       "title": "رياضيات الصف الثالث المتوسط",
       "description": "الدالة، والأسس واللوغريثمات، والمعادلات الآنية، والدائرة، والتحليل، ومعادلات الدرجة الثانية، والإحصاء، والحجوم",
       "version": 1,
-      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/6a8975fa34f908a80319b35250c854875d395366/courses/math-grade9-sd.json",
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/f775c0b00c9e273819bd49c2a6217f6dafcc2abb/courses/math-grade9-sd.json",
       "emoji": "📐",
       "level": "الصف الثالث المتوسط",
       "tags": [
@@ -157,7 +157,44 @@
         "الوحدة السابعة: الإحصاء",
         "الوحدة الثامنة: الحجوم"
       ],
-      "updatedAt": "2026-12-12T09:29:22+00:00"
+      "updatedAt": "2026-12-12T09:35:47+00:00"
+    },
+    {
+      "id": "hsk1-chinese",
+      "title": "الصينية للمبتدئين HSK1",
+      "description": "كورس للتعلم الذاتي يغطي مستوى HSK1 كاملاً وفق منهج HSK 3.0 الجديد (300 كلمة): البينيين والنغمات والحروف الصينية والقواعد الأساسية، بشرح عربي مبسط وجمل من الحياة اليومية",
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/AdilMKhair/sullam-courses/f775c0b00c9e273819bd49c2a6217f6dafcc2abb/courses/hsk1-chinese.json",
+      "emoji": "📘",
+      "level": "",
+      "tags": [],
+      "sortOrder": 100,
+      "stats": {
+        "units": 14,
+        "lessons": 51,
+        "items": 300,
+        "pages": 108,
+        "quiz": 153
+      },
+      "sizeBytes": 249288,
+      "sha256": "79f25dc3b0a58bc5e9c0c405dc19bebd46ded95bf65b5065f0a3e1cb4bb18d2d",
+      "units": [
+        "الوحدة الأولى: التحية والأصوات",
+        "الوحدة الثانية: الأرقام",
+        "الوحدة الثالثة: التعارف",
+        "الوحدة الرابعة: العائلة والأصدقاء",
+        "الوحدة الخامسة: هذا وذاك وأين",
+        "الوحدة السادسة: الدراسة والعمل",
+        "الوحدة السابعة: الطعام والشراب",
+        "الوحدة الثامنة: الوقت والتاريخ",
+        "الوحدة التاسعة: التسوق",
+        "الوحدة العاشرة: المواصلات والأماكن",
+        "الوحدة الحادية عشرة: يومي",
+        "الوحدة الثانية عشرة: الهوايات والرأي",
+        "الوحدة الثالثة عشرة: الطقس والصحة",
+        "الوحدة الرابعة عشرة: كلمات صغيرة مهمة"
+      ],
+      "updatedAt": "2026-12-12T09:35:47+00:00"
     }
   ]
 }
