@@ -1,0 +1,1819 @@
+{
+  "id": "scrum-guide-2020",
+  "version": 1,
+  "title": "Scrum Essentials: The 2020 Scrum Guide",
+  "description": "A self-study course covering the full 2020 Scrum Guide: theory, values, the Scrum Team, the five events, the three artifacts and their commitments. Adapted from The Scrum Guide by Ken Schwaber and Jeff Sutherland, licensed CC BY-SA 4.0.",
+  "units": [
+    {
+      "title": "Unit 1: Foundations",
+      "lessons": [
+        {
+          "title": "What Is Scrum?",
+          "intro": "Before learning the parts, see the whole: what Scrum is, who defined it, and why it is deliberately small.",
+          "content": [
+            {
+              "title": "A small framework for hard problems",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "**Scrum** is a **lightweight framework** that helps people, teams and organizations create value by building adaptive solutions to a **complex problem**."
+                },
+                {
+                  "type": "text",
+                  "body": "\"Lightweight\" means it contains only a few roles, events, artifacts and rules. Everything else, such as estimation techniques or engineering practices, is left to the people using it."
+                },
+                {
+                  "type": "text",
+                  "body": "A complex problem is one where more is unknown than known: requirements change, technology surprises you, and people interact in unpredictable ways. Detailed upfront plans break down in that world."
+                },
+                {
+                  "type": "note",
+                  "body": "Scrum is used far beyond software: in research, marketing, education, government and hardware. Treat words like \"product\" broadly."
+                }
+              ]
+            },
+            {
+              "title": "The official definition and its authors",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "The **Scrum Guide** is the single official definition of Scrum. It was written by Ken Schwaber and Jeff Sutherland, who first presented Scrum in 1995. The first Guide appeared in 2010, and this course follows the November 2020 edition."
+                },
+                {
+                  "type": "text",
+                  "body": "Scrum is **intentionally incomplete**. It defines the parts required to work, and the rules guide relationships and interactions, but it does not tell you every step. Your team's own practices fill the gaps."
+                },
+                {
+                  "type": "text",
+                  "body": "Changing the core design or skipping elements hides problems and limits the benefits. Using only parts of it is not Scrum."
+                },
+                {
+                  "type": "table",
+                  "head": [
+                    "Scrum is",
+                    "Scrum is not"
+                  ],
+                  "rows": [
+                    [
+                      "A framework",
+                      "A detailed methodology"
+                    ],
+                    [
+                      "Built for complex, changing work",
+                      "A fixed plan made upfront"
+                    ],
+                    [
+                      "Free, and offered in the Scrum Guide",
+                      "A product you must buy"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "About this course",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "This course is adapted from The Scrum Guide (November 2020) by Ken Schwaber and Jeff Sutherland, published under the Creative Commons Attribution-ShareAlike 4.0 license. This adapted version is shared under the same license. The original is free at scrumguides.org."
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "type": "tf",
+              "statement": "Scrum is described as a lightweight framework",
+              "answer": true,
+              "explain": "It deliberately contains only the minimum set of parts needed."
+            },
+            {
+              "type": "tf",
+              "statement": "The Scrum Guide prescribes every practice a team should use",
+              "answer": false,
+              "explain": "Scrum is intentionally incomplete. Teams add their own practices inside the framework."
+            },
+            {
+              "type": "mcq",
+              "question": "Which kind of problem is Scrum designed for?",
+              "options": [
+                "A complex problem with many unknowns",
+                "A simple, fully predictable task",
+                "A problem solved once by a fixed plan",
+                "A purely clerical routine"
+              ],
+              "answer": 0,
+              "explain": "Scrum shines where more is unknown than known."
+            }
+          ],
+          "items": [
+            {
+              "term": "Scrum",
+              "definition": "A lightweight framework that helps people and teams generate value through adaptive solutions for complex problems",
+              "english": "",
+              "example": "Our marketing team adopted Scrum to release campaigns in short learning cycles.",
+              "emoji": "🏉"
+            },
+            {
+              "term": "Scrum Guide",
+              "definition": "The official document, written by Ken Schwaber and Jeff Sutherland, that defines Scrum",
+              "english": "",
+              "example": "When the team argued about the rules, they checked the Scrum Guide.",
+              "emoji": "📘"
+            },
+            {
+              "term": "Lightweight Framework",
+              "definition": "A minimal structure of roles, events, artifacts and rules that leaves detailed practices to the team",
+              "english": "",
+              "example": "As a lightweight framework, Scrum does not dictate how to estimate work.",
+              "emoji": "🪶"
+            },
+            {
+              "term": "Complex Problem",
+              "definition": "A problem where more is unknown than known, so outcomes cannot be fully planned in advance",
+              "english": "",
+              "example": "Building a new app for an unknown market is a complex problem.",
+              "emoji": "🧩"
+            },
+            {
+              "term": "Intentionally Incomplete",
+              "definition": "The design choice that Scrum defines only the essentials and lets teams fill in their own practices",
+              "english": "",
+              "example": "Scrum is intentionally incomplete, so the team chose its own testing approach.",
+              "emoji": "🕳️"
+            }
+          ]
+        },
+        {
+          "title": "Scrum Theory",
+          "intro": "Scrum stands on two ideas: learn from what actually happens, and cut waste. Here is how it uses them to control risk.",
+          "content": [
+            {
+              "title": "Empiricism and lean thinking",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "**Empiricism** says knowledge comes from experience, and decisions should be based on what is observed rather than on predictions or assumptions."
+                },
+                {
+                  "type": "text",
+                  "body": "**Lean Thinking** reduces waste and keeps attention on the essentials that create value."
+                },
+                {
+                  "type": "text",
+                  "body": "Together they mean: try something small, look at the real result, then decide the next step."
+                }
+              ]
+            },
+            {
+              "title": "Iterative and incremental",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "Scrum takes an **iterative** approach: work happens in repeated, short cycles, and each cycle is a chance to learn."
+                },
+                {
+                  "type": "text",
+                  "body": "It is also **incremental**: each cycle adds a usable piece of the product on top of what already exists."
+                },
+                {
+                  "type": "text",
+                  "body": "This approach improves **predictability** and controls risk, because you find mistakes after days or weeks instead of after months."
+                },
+                {
+                  "type": "table",
+                  "head": [
+                    "Approach",
+                    "What it means",
+                    "Benefit"
+                  ],
+                  "rows": [
+                    [
+                      "Iterative",
+                      "Repeat short cycles",
+                      "Frequent learning"
+                    ],
+                    [
+                      "Incremental",
+                      "Add a usable piece each cycle",
+                      "Value arrives early"
+                    ]
+                  ]
+                },
+                {
+                  "type": "note",
+                  "body": "Scrum also relies on people who together have all the skills and expertise to do the work, and who share or acquire skills as needed."
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "In Scrum, decisions should be based on:",
+              "options": [
+                "What has been observed",
+                "Long-range predictions",
+                "The opinion of the most senior person",
+                "A fixed plan made at the start"
+              ],
+              "answer": 0,
+              "explain": "This is the core of empiricism."
+            },
+            {
+              "type": "tf",
+              "statement": "Lean thinking focuses on reducing waste",
+              "answer": true,
+              "explain": "It keeps attention on what creates value."
+            },
+            {
+              "type": "tf",
+              "statement": "Working in long cycles makes risk easier to control",
+              "answer": false,
+              "explain": "Short iterative cycles reveal problems early, which controls risk."
+            }
+          ],
+          "items": [
+            {
+              "term": "Empiricism",
+              "definition": "The idea that knowledge comes from experience and decisions should rest on what is actually observed",
+              "english": "",
+              "example": "Thanks to empiricism, the team changed course after seeing real user data.",
+              "emoji": "🔬"
+            },
+            {
+              "term": "Lean Thinking",
+              "definition": "A way of working that reduces waste and focuses on the essentials that create value",
+              "english": "",
+              "example": "Lean thinking led the team to drop reports that nobody read.",
+              "emoji": "✂️"
+            },
+            {
+              "term": "Iterative",
+              "definition": "Working in repeated short cycles, learning from each one before starting the next",
+              "english": "",
+              "example": "The iterative rhythm let the team improve its design every two weeks.",
+              "emoji": "🔁"
+            },
+            {
+              "term": "Incremental",
+              "definition": "Building the product in small usable additions, each one adding to the previous",
+              "english": "",
+              "example": "Their incremental releases gave customers new features every month.",
+              "emoji": "🧱"
+            },
+            {
+              "term": "Predictability",
+              "definition": "The ability to forecast outcomes reliably, which Scrum improves through short feedback cycles",
+              "english": "",
+              "example": "Short cycles improved predictability, so the manager trusted the team's forecasts.",
+              "emoji": "🎯"
+            }
+          ]
+        },
+        {
+          "title": "The Three Pillars",
+          "intro": "Empiricism only works when three things are present. Remove one and the others collapse.",
+          "content": [
+            {
+              "title": "Transparency",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "**Transparency** means the process and the work must be visible to those doing the work and those receiving it."
+                },
+                {
+                  "type": "text",
+                  "body": "Important decisions are based on the state of the artifacts. If the artifacts are unclear, decisions can reduce value and increase risk."
+                },
+                {
+                  "type": "note",
+                  "body": "Transparency enables inspection. Inspecting something that is not transparent is misleading."
+                }
+              ]
+            },
+            {
+              "title": "Inspection",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "**Inspection** means checking the artifacts and the progress toward agreed goals frequently and carefully, to detect any **undesirable variance** or problem."
+                },
+                {
+                  "type": "text",
+                  "body": "Scrum gives inspection a steady rhythm through its events."
+                },
+                {
+                  "type": "note",
+                  "body": "Inspection enables adaptation. Inspection without adaptation is pointless."
+                }
+              ]
+            },
+            {
+              "title": "Adaptation",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "**Adaptation** means that if any aspect of the process deviates outside acceptable limits, or the product is unacceptable, the process or the materials being produced must be adjusted as soon as possible."
+                },
+                {
+                  "type": "text",
+                  "body": "Adaptation becomes harder when the people involved are not empowered to manage themselves."
+                },
+                {
+                  "type": "table",
+                  "head": [
+                    "Pillar",
+                    "Key question"
+                  ],
+                  "rows": [
+                    [
+                      "Transparency",
+                      "Can everyone see the real state of the work?"
+                    ],
+                    [
+                      "Inspection",
+                      "Are we checking often enough to spot problems?"
+                    ],
+                    [
+                      "Adaptation",
+                      "Do we adjust quickly when something is off?"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "type": "order",
+              "question": "Order the pillars as each one enables the next",
+              "tokens": [
+                "Transparency",
+                "Inspection",
+                "Adaptation"
+              ],
+              "explain": "Transparency enables inspection, and inspection enables adaptation."
+            },
+            {
+              "type": "tf",
+              "statement": "Inspection without adaptation is still very valuable",
+              "answer": false,
+              "explain": "The Guide calls inspection without adaptation pointless."
+            },
+            {
+              "type": "mcq",
+              "question": "A dashboard shows outdated numbers. Which pillar is weakest?",
+              "options": [
+                "Transparency",
+                "Inspection",
+                "Adaptation",
+                "Iterative"
+              ],
+              "answer": 0,
+              "explain": "The work is not visible as it really is."
+            }
+          ],
+          "items": [
+            {
+              "term": "Transparency",
+              "definition": "The pillar requiring that the process and the work be visible to those doing and receiving it",
+              "english": "",
+              "example": "Transparency improved when the team made its board visible to the whole company.",
+              "emoji": "🪟"
+            },
+            {
+              "term": "Inspection",
+              "definition": "The pillar of frequently and diligently checking artifacts and progress to detect problems",
+              "english": "",
+              "example": "During inspection, the team noticed it was behind on its goal.",
+              "emoji": "🔍"
+            },
+            {
+              "term": "Adaptation",
+              "definition": "The pillar of adjusting the process or product as soon as possible when it drifts outside acceptable limits",
+              "english": "",
+              "example": "Adaptation meant changing the plan the same day the problem appeared.",
+              "emoji": "🔧"
+            },
+            {
+              "term": "Undesirable Variance",
+              "definition": "A deviation from the expected state or goal that inspection is meant to detect",
+              "english": "",
+              "example": "The weekly check revealed an undesirable variance in quality.",
+              "emoji": "📉"
+            }
+          ]
+        },
+        {
+          "title": "The Scrum Values",
+          "intro": "Scrum succeeds or fails on how people behave. Five values guide that behavior.",
+          "content": [
+            {
+              "title": "Five values",
+              "blocks": [
+                {
+                  "type": "table",
+                  "head": [
+                    "Value",
+                    "In practice"
+                  ],
+                  "rows": [
+                    [
+                      "Commitment",
+                      "Members commit to achieving goals and to supporting each other"
+                    ],
+                    [
+                      "Focus",
+                      "Attention stays on the work of the current cycle to make the best progress"
+                    ],
+                    [
+                      "Openness",
+                      "The team and stakeholders are open about the work and its challenges"
+                    ],
+                    [
+                      "Respect",
+                      "Members respect each other as capable, independent people, and are respected in return"
+                    ],
+                    [
+                      "Courage",
+                      "Members have the courage to do the right thing and work on tough problems"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Why values matter",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "The values give direction to the team's work, actions and behavior. Decisions, steps and the way Scrum is used should reinforce them, not weaken them."
+                },
+                {
+                  "type": "text",
+                  "body": "Team members learn and explore the values as they work with the events and artifacts. Commitment and courage grow through practice, not through posters on a wall."
+                },
+                {
+                  "type": "note",
+                  "body": "When people live these values, the pillars come to life and trust grows."
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "A developer admits a task is harder than expected and asks for help. Which value is shown most?",
+              "options": [
+                "Openness",
+                "Focus",
+                "Lean Thinking",
+                "Predictability"
+              ],
+              "answer": 0,
+              "explain": "Being open about the work and its challenges."
+            },
+            {
+              "type": "tf",
+              "statement": "Courage includes working on tough problems",
+              "answer": true,
+              "explain": "Members have the courage to do the right thing and tackle hard problems."
+            },
+            {
+              "type": "mcq",
+              "question": "How many Scrum values are there?",
+              "options": [
+                "5",
+                "3",
+                "4",
+                "7"
+              ],
+              "answer": 0,
+              "explain": "Commitment, Focus, Openness, Respect and Courage."
+            }
+          ],
+          "items": [
+            {
+              "term": "Commitment",
+              "definition": "The value of being dedicated to the team's goals and to supporting one another",
+              "english": "",
+              "example": "Out of commitment, she stayed to help a teammate finish testing.",
+              "emoji": "🤝"
+            },
+            {
+              "term": "Focus",
+              "definition": "The value of concentrating on the current work to make the best possible progress toward goals",
+              "english": "",
+              "example": "To keep their focus, the team paused new requests until the cycle ended.",
+              "emoji": "🎯"
+            },
+            {
+              "term": "Openness",
+              "definition": "The value of being transparent with each other and stakeholders about the work and its challenges",
+              "english": "",
+              "example": "Openness meant telling the client early that a feature was at risk.",
+              "emoji": "🔓"
+            },
+            {
+              "term": "Respect",
+              "definition": "The value of treating teammates as capable, independent people, and being treated the same way",
+              "english": "",
+              "example": "Out of respect, the lead let the specialists choose their own approach.",
+              "emoji": "🙇"
+            },
+            {
+              "term": "Courage",
+              "definition": "The value of doing the right thing and taking on tough problems",
+              "english": "",
+              "example": "It took courage to say the deadline was unrealistic.",
+              "emoji": "🦁"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2: The Scrum Team",
+      "lessons": [
+        {
+          "title": "The Scrum Team",
+          "intro": "The fundamental unit of Scrum is a small team of people. Here is what makes it different from a traditional team.",
+          "content": [
+            {
+              "title": "A small, unified team",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "The **Scrum Team** has three kinds of members: one person who establishes Scrum, one person who owns the product, and the people who build it. You will meet these three accountabilities in the next lesson. There are no sub-teams and no hierarchies."
+                },
+                {
+                  "type": "text",
+                  "body": "It is a cohesive unit of professionals focused on one long-term objective at a time."
+                },
+                {
+                  "type": "text",
+                  "body": "The team is small enough to stay nimble and large enough to complete significant work, typically **10 or fewer people**. Smaller teams communicate better and are more productive."
+                },
+                {
+                  "type": "note",
+                  "body": "If a team grows too large, it should reorganize into several cohesive Scrum Teams that share the same long-term objective, the same list of work, and the same person deciding priorities."
+                }
+              ]
+            },
+            {
+              "title": "Cross-functional and self-managing",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "**Cross-Functional**: the team has all the skills needed to create value in each cycle, without depending on outsiders."
+                },
+                {
+                  "type": "text",
+                  "body": "**Self-Managing**: the team decides internally who does what, when, and how."
+                },
+                {
+                  "type": "text",
+                  "body": "The team is responsible for all product-related activities: working with stakeholders, verification, maintenance, operation, experimentation, research and development."
+                },
+                {
+                  "type": "text",
+                  "body": "A **stakeholder** is anyone outside the team with an interest in the product, such as customers, users or sponsors."
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What is the typical maximum size of a Scrum Team?",
+              "options": [
+                "10 people",
+                "3 people",
+                "25 people",
+                "There is no guidance"
+              ],
+              "answer": 0,
+              "explain": "The Guide says typically 10 or fewer."
+            },
+            {
+              "type": "tf",
+              "statement": "A large Scrum Team should split into sub-teams with a team lead each",
+              "answer": false,
+              "explain": "There are no sub-teams or hierarchies. Large teams reorganize into several Scrum Teams."
+            },
+            {
+              "type": "tf",
+              "statement": "A self-managing team decides who does what, when and how",
+              "answer": true,
+              "explain": "Self-management is internal decision-making about the work."
+            }
+          ],
+          "items": [
+            {
+              "term": "Scrum Team",
+              "definition": "A small team of one Scrum Master, one Product Owner and Developers, with no sub-teams or hierarchy",
+              "english": "",
+              "example": "The Scrum Team has seven members working on the mobile app.",
+              "emoji": "👥"
+            },
+            {
+              "term": "Cross-Functional",
+              "definition": "Having all the skills needed within the team to create value in each cycle",
+              "english": "",
+              "example": "Because the team is cross-functional, it did not wait for a separate testing department.",
+              "emoji": "🛠️"
+            },
+            {
+              "term": "Self-Managing",
+              "definition": "Deciding internally who does what, when and how, without being directed from outside",
+              "english": "",
+              "example": "A self-managing team chose to pair programmers on the hardest feature.",
+              "emoji": "🧭"
+            },
+            {
+              "term": "Stakeholder",
+              "definition": "Anyone outside the team with an interest in the product, such as a customer, user or sponsor",
+              "english": "",
+              "example": "The sponsor is a key stakeholder who attends every review.",
+              "emoji": "🧑‍💼"
+            }
+          ]
+        },
+        {
+          "title": "Three Accountabilities",
+          "intro": "Scrum defines three specific accountabilities inside the team. They are about responsibility, not job titles.",
+          "content": [
+            {
+              "title": "Accountabilities, not job titles",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "The 2020 Guide speaks of **accountability** rather than roles. The entire team is accountable for creating a valuable, useful product piece every cycle."
+                },
+                {
+                  "type": "text",
+                  "body": "Inside the team there are three specific accountabilities:"
+                },
+                {
+                  "type": "table",
+                  "head": [
+                    "Accountability",
+                    "Accountable for"
+                  ],
+                  "rows": [
+                    [
+                      "Developers",
+                      "Creating the usable piece of product each cycle"
+                    ],
+                    [
+                      "Product Owner",
+                      "Maximizing the value of the product"
+                    ],
+                    [
+                      "Scrum Master",
+                      "The team's effectiveness and establishing Scrum"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The Developers",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "**Developers** are the people committed to creating any aspect of a usable product piece each cycle. The word includes everyone doing the work, not only programmers."
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "They create the plan for the cycle.",
+                    "They instill quality by following the agreed quality standard.",
+                    "They adapt their plan each day toward the goal.",
+                    "They hold each other accountable as professionals."
+                  ]
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "Who is accountable for maximizing the value of the product?",
+              "options": [
+                "Product Owner",
+                "Scrum Master",
+                "Developers",
+                "The stakeholders"
+              ],
+              "answer": 0,
+              "explain": "Value is the Product Owner's accountability."
+            },
+            {
+              "type": "tf",
+              "statement": "In Scrum, \"Developers\" can include designers, testers and analysts",
+              "answer": true,
+              "explain": "It means anyone doing the work, not only programmers."
+            },
+            {
+              "type": "tf",
+              "statement": "The Scrum Master is accountable for creating the product",
+              "answer": false,
+              "explain": "The Developers create the product. The Scrum Master is accountable for the team's effectiveness."
+            }
+          ],
+          "items": [
+            {
+              "term": "Accountability",
+              "definition": "A specific responsibility someone must answer for, used in the 2020 Guide instead of roles",
+              "english": "",
+              "example": "The Guide replaced \"roles\" with \"accountability\" to stress ownership of results.",
+              "emoji": "⚖️"
+            },
+            {
+              "term": "Developers",
+              "definition": "The team members committed to creating a usable product piece each cycle, whatever their specialty",
+              "english": "",
+              "example": "The Developers include two coders, a designer and a tester.",
+              "emoji": "👩‍💻"
+            },
+            {
+              "term": "Product Owner",
+              "definition": "The person accountable for maximizing the value of the product resulting from the team's work",
+              "english": "",
+              "example": "The Product Owner decided that the payment feature comes first.",
+              "emoji": "🧑‍✈️"
+            },
+            {
+              "term": "Scrum Master",
+              "definition": "The person accountable for establishing Scrum and for the Scrum Team's effectiveness",
+              "english": "",
+              "example": "The Scrum Master helped the team remove a blocker with another department.",
+              "emoji": "🧑‍🏫"
+            }
+          ]
+        },
+        {
+          "title": "The Product Owner",
+          "intro": "One person decides what is most valuable to build next. Here is how that works.",
+          "content": [
+            {
+              "title": "Managing the Product Backlog",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "The Product Owner is accountable for effective management of the **Product Backlog**, the ordered list of everything needed to improve the product. This includes:"
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Developing and clearly communicating the long-term goal of the product.",
+                    "Creating and clearly communicating each **Product Backlog Item**.",
+                    "**Ordering** the items, deciding what comes first.",
+                    "Ensuring the Product Backlog is transparent, visible and understood."
+                  ]
+                },
+                {
+                  "type": "text",
+                  "body": "The Product Owner may do this work or use **delegation** to others, but the Product Owner remains accountable."
+                }
+              ]
+            },
+            {
+              "title": "One person with real authority",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "The Product Owner is one person, not a committee. They may represent the needs of many stakeholders in the Product Backlog."
+                },
+                {
+                  "type": "text",
+                  "body": "Anyone wanting to change the Product Backlog must convince the Product Owner."
+                },
+                {
+                  "type": "text",
+                  "body": "The whole organization must respect the Product Owner's decisions. Those decisions are visible in the content and order of the Product Backlog."
+                },
+                {
+                  "type": "note",
+                  "body": "The Product Owner's main focus is **product value**: the benefit the product brings to customers and the organization, not the amount of work done."
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "type": "tf",
+              "statement": "The Product Owner can delegate backlog work but remains accountable",
+              "answer": true,
+              "explain": "Delegation does not transfer accountability."
+            },
+            {
+              "type": "tf",
+              "statement": "A committee of managers can act as the Product Owner",
+              "answer": false,
+              "explain": "The Product Owner is one person, not a committee."
+            },
+            {
+              "type": "mcq",
+              "question": "A sales director wants a feature moved to the top of the Product Backlog. What should they do?",
+              "options": [
+                "Convince the Product Owner",
+                "Tell the Developers directly",
+                "Ask the Scrum Master to reorder it",
+                "Add it to the plan themselves"
+              ],
+              "answer": 0,
+              "explain": "Only the Product Owner orders the Product Backlog."
+            }
+          ],
+          "items": [
+            {
+              "term": "Product Backlog",
+              "definition": "An emergent, ordered list of what is needed to improve the product, and the single source of work for the team",
+              "english": "",
+              "example": "The Product Owner added customer feedback to the Product Backlog.",
+              "emoji": "📋"
+            },
+            {
+              "term": "Product Backlog Item",
+              "definition": "One entry in the Product Backlog describing a piece of work, such as a feature, fix or improvement",
+              "english": "",
+              "example": "Each Product Backlog Item has a short description and a size.",
+              "emoji": "🗒️"
+            },
+            {
+              "term": "Ordering",
+              "definition": "Arranging Product Backlog items by priority, a decision made by the Product Owner",
+              "english": "",
+              "example": "After ordering, the login fix moved to the top.",
+              "emoji": "🔢"
+            },
+            {
+              "term": "Delegation",
+              "definition": "Assigning backlog work to others while the Product Owner stays accountable",
+              "english": "",
+              "example": "Through delegation, an analyst writes items, but the Product Owner approves the order.",
+              "emoji": "📤"
+            },
+            {
+              "term": "Product Value",
+              "definition": "The benefit the product delivers to customers and the organization, which the Product Owner maximizes",
+              "english": "",
+              "example": "To increase product value, the Product Owner cut a rarely used feature.",
+              "emoji": "💎"
+            }
+          ]
+        },
+        {
+          "title": "The Scrum Master",
+          "intro": "The Scrum Master is a true leader who serves three groups: the team, the Product Owner, and the organization.",
+          "content": [
+            {
+              "title": "Serving the Scrum Team",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "The Scrum Master is accountable for the team's effectiveness and for helping everyone understand Scrum theory and practice. They are a **true leader** who serves."
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "**Coaching** team members in self-management and cross-functionality.",
+                    "Helping the team stay on high-value, finished work.",
+                    "Causing the removal of each **impediment** to the team's progress.",
+                    "Ensuring events take place, stay positive and productive, and keep within their time limits."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Serving the Product Owner and the organization",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "For the Product Owner, the Scrum Master helps find techniques for defining the product's goal and managing the backlog, helps the team write clear and concise backlog items, supports empirical planning, and uses **facilitation** for stakeholder collaboration when needed."
+                },
+                {
+                  "type": "text",
+                  "body": "For the organization, the Scrum Master leads, trains and coaches Scrum adoption, plans and advises implementations, helps people understand an empirical approach to complex work, and removes barriers between stakeholders and teams."
+                },
+                {
+                  "type": "table",
+                  "head": [
+                    "Serves",
+                    "Main help"
+                  ],
+                  "rows": [
+                    [
+                      "Scrum Team",
+                      "Coaching, removing impediments, healthy events"
+                    ],
+                    [
+                      "Product Owner",
+                      "Backlog techniques, empirical planning"
+                    ],
+                    [
+                      "Organization",
+                      "Adoption, training, removing barriers"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "The team waits weeks for server access from IT. What should the Scrum Master do?",
+              "options": [
+                "Cause the removal of the impediment",
+                "Ignore it, as it is outside Scrum",
+                "Assign the task to a Developer",
+                "Extend the cycle"
+              ],
+              "answer": 0,
+              "explain": "Removing impediments is a core Scrum Master service."
+            },
+            {
+              "type": "tf",
+              "statement": "The Scrum Master also serves the wider organization",
+              "answer": true,
+              "explain": "They lead, train and coach Scrum adoption."
+            },
+            {
+              "type": "tf",
+              "statement": "The Scrum Master assigns tasks to Developers",
+              "answer": false,
+              "explain": "The team is self-managing. The Scrum Master coaches rather than directs."
+            }
+          ],
+          "items": [
+            {
+              "term": "Impediment",
+              "definition": "Anything that blocks or slows the team's progress, which the Scrum Master works to remove",
+              "english": "",
+              "example": "The slow approval process was the biggest impediment to the team.",
+              "emoji": "🚧"
+            },
+            {
+              "term": "Coaching",
+              "definition": "Helping people grow skills such as self-management, without directing their work",
+              "english": "",
+              "example": "Through coaching, the team learned to resolve its own conflicts.",
+              "emoji": "🗣️"
+            },
+            {
+              "term": "Facilitation",
+              "definition": "Guiding a meeting or collaboration so the group reaches a useful outcome",
+              "english": "",
+              "example": "With good facilitation, the workshop ended with clear decisions.",
+              "emoji": "🧑‍⚖️"
+            },
+            {
+              "term": "True Leader",
+              "definition": "How the Guide describes the Scrum Master: a leader who serves the team and the organization",
+              "english": "",
+              "example": "As a true leader, the Scrum Master put the team's needs ahead of her own agenda.",
+              "emoji": "🌟"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3: The Scrum Events",
+      "lessons": [
+        {
+          "title": "The Sprint",
+          "intro": "Everything in Scrum happens inside a repeating, fixed-length container. This is its heartbeat.",
+          "content": [
+            {
+              "title": "The container for all events",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "The **Sprint** is a fixed-length period of **one month or less** in which ideas are turned into value. A new Sprint starts immediately after the previous one ends."
+                },
+                {
+                  "type": "text",
+                  "body": "All the work happens within Sprints, including planning, daily coordination, review and retrospective."
+                },
+                {
+                  "type": "text",
+                  "body": "Each **Scrum Event** is a formal opportunity to inspect and adapt. Events create regularity and reduce the need for meetings not defined in Scrum. They are best held at the same time and place."
+                },
+                {
+                  "type": "text",
+                  "body": "Every event has a **timebox**, a maximum duration it must not exceed."
+                }
+              ]
+            },
+            {
+              "title": "Rules during the Sprint",
+              "blocks": [
+                {
+                  "type": "list",
+                  "items": [
+                    "No changes are made that would endanger the Sprint's goal.",
+                    "Quality does not decrease.",
+                    "The Product Backlog is refined as needed.",
+                    "Scope may be clarified and renegotiated with the Product Owner as more is learned."
+                  ]
+                },
+                {
+                  "type": "text",
+                  "body": "Sprints longer than a month can make goals invalid, increase complexity and raise risk. Shorter Sprints create more learning cycles and limit the risk of cost and effort to a smaller time frame."
+                }
+              ]
+            },
+            {
+              "title": "Cancelling a Sprint",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "**Sprint Cancellation** is possible only if the Sprint's goal becomes obsolete, and only the Product Owner has the authority to cancel."
+                },
+                {
+                  "type": "note",
+                  "body": "The Sprint contains four other events, covered in the next lessons: a planning event at the start, a short daily check, and two inspection events at the end."
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What is the maximum length of a Sprint?",
+              "options": [
+                "One month",
+                "Two months",
+                "One quarter",
+                "There is no limit"
+              ],
+              "answer": 0,
+              "explain": "A Sprint is one month or less."
+            },
+            {
+              "type": "mcq",
+              "question": "Who can cancel a Sprint?",
+              "options": [
+                "The Product Owner",
+                "The Scrum Master",
+                "The Developers",
+                "Any stakeholder"
+              ],
+              "answer": 0,
+              "explain": "Only the Product Owner, and only when the goal becomes obsolete."
+            },
+            {
+              "type": "tf",
+              "statement": "Quality may be reduced to finish the Sprint on time",
+              "answer": false,
+              "explain": "Quality does not decrease. Scope can be renegotiated instead."
+            }
+          ],
+          "items": [
+            {
+              "term": "Sprint",
+              "definition": "A fixed-length event of one month or less that contains all the other Scrum events and turns ideas into value",
+              "english": "",
+              "example": "The team works in two-week Sprint cycles.",
+              "emoji": "🏃"
+            },
+            {
+              "term": "Scrum Event",
+              "definition": "A formal opportunity in Scrum to inspect and adapt, held regularly with a timebox",
+              "english": "",
+              "example": "Each Scrum Event happens at the same time and place to reduce complexity.",
+              "emoji": "📅"
+            },
+            {
+              "term": "Timebox",
+              "definition": "The maximum duration an event is allowed to take",
+              "english": "",
+              "example": "The meeting ended on time because the team respected the timebox.",
+              "emoji": "⏱️"
+            },
+            {
+              "term": "Sprint Cancellation",
+              "definition": "Ending a Sprint early, allowed only by the Product Owner when the Sprint's goal becomes obsolete",
+              "english": "",
+              "example": "After the client cancelled the project, the Product Owner chose Sprint Cancellation.",
+              "emoji": "🛑"
+            }
+          ]
+        },
+        {
+          "title": "Sprint Planning",
+          "intro": "The Sprint begins by answering three questions: why, what, and how.",
+          "content": [
+            {
+              "title": "Three topics",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "**Sprint Planning** starts the Sprint. The whole Scrum Team collaborates, and may invite others for advice."
+                },
+                {
+                  "type": "table",
+                  "head": [
+                    "Topic",
+                    "Question",
+                    "Who leads"
+                  ],
+                  "rows": [
+                    [
+                      "One",
+                      "Why is this Sprint valuable?",
+                      "Product Owner proposes, whole team agrees"
+                    ],
+                    [
+                      "Two",
+                      "What can be done this Sprint?",
+                      "Developers select, with the Product Owner"
+                    ],
+                    [
+                      "Three",
+                      "How will the work get done?",
+                      "Developers alone"
+                    ]
+                  ]
+                },
+                {
+                  "type": "text",
+                  "body": "Topic one produces the **Sprint Goal**, the single objective that explains why the Sprint is valuable. It must be finalized before planning ends."
+                },
+                {
+                  "type": "text",
+                  "body": "For topic two, the Developers choose items. Their **forecast** gets better as they know more about their past performance, their upcoming **capacity**, and their quality standard."
+                },
+                {
+                  "type": "text",
+                  "body": "For topic three, the Developers plan the work, often by breaking items into pieces of one day or less. How this is done is up to them alone."
+                }
+              ]
+            },
+            {
+              "title": "Timebox",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "Sprint Planning is timeboxed to a maximum of **8 hours** for a one-month Sprint. For shorter Sprints, it is usually shorter."
+                },
+                {
+                  "type": "note",
+                  "body": "The Sprint Goal, the selected items and the delivery plan together form the Developers' plan for the Sprint, which you will study in Unit 4."
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "type": "order",
+              "question": "Order the three Sprint Planning topics",
+              "tokens": [
+                "Why is this Sprint valuable",
+                "What can be done",
+                "How will the work get done"
+              ],
+              "explain": "Why, then what, then how."
+            },
+            {
+              "type": "mcq",
+              "question": "What is the maximum timebox of Sprint Planning for a one-month Sprint?",
+              "options": [
+                "8 hours",
+                "2 hours",
+                "4 hours",
+                "1 day and a half"
+              ],
+              "answer": 0,
+              "explain": "Shorter Sprints usually need less."
+            },
+            {
+              "type": "tf",
+              "statement": "The Product Owner decides how the Developers will build the selected items",
+              "answer": false,
+              "explain": "How the work gets done is decided by the Developers alone."
+            }
+          ],
+          "items": [
+            {
+              "term": "Sprint Planning",
+              "definition": "The event that starts the Sprint, where the team decides why, what and how",
+              "english": "",
+              "example": "During Sprint Planning, the team agreed to focus on the checkout flow.",
+              "emoji": "🗺️"
+            },
+            {
+              "term": "Sprint Goal",
+              "definition": "The single objective for the Sprint, explaining why it is valuable, and the commitment of the Sprint Backlog",
+              "english": "",
+              "example": "The Sprint Goal was \"Customers can pay by card\".",
+              "emoji": "🥅"
+            },
+            {
+              "term": "Capacity",
+              "definition": "The amount of work the Developers can realistically take on in the coming Sprint",
+              "english": "",
+              "example": "Two holidays reduced the team's capacity this Sprint.",
+              "emoji": "🔋"
+            },
+            {
+              "term": "Forecast",
+              "definition": "The Developers' prediction of how much work they can complete, based on past performance and capacity",
+              "english": "",
+              "example": "Their forecast was ten items, based on the last three Sprints.",
+              "emoji": "🌤️"
+            }
+          ]
+        },
+        {
+          "title": "The Daily Scrum",
+          "intro": "Fifteen minutes a day to inspect progress and adjust the plan.",
+          "content": [
+            {
+              "title": "Purpose and format",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "The **Daily Scrum** is a **15-minute** event for the Developers, held at the same time and place every working day of the Sprint to reduce complexity."
+                },
+                {
+                  "type": "text",
+                  "body": "Its purpose is to inspect progress toward the Sprint's goal and adapt the plan as needed, producing an **actionable plan** for the next day of work."
+                },
+                {
+                  "type": "text",
+                  "body": "If the Product Owner or Scrum Master are actively working on items in the plan, they take part as Developers."
+                }
+              ]
+            },
+            {
+              "title": "Freedom of structure",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "The Developers can use any structure and techniques they want, as long as the meeting focuses on progress toward the goal and produces an actionable plan."
+                },
+                {
+                  "type": "text",
+                  "body": "The Daily Scrum improves communication, identifies impediments, promotes quick decision-making, and reduces the need for other meetings."
+                },
+                {
+                  "type": "note",
+                  "body": "The Daily Scrum is not the only time to adjust the plan. Developers often meet during the day for **re-planning** in more detail."
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What is the timebox of the Daily Scrum?",
+              "options": [
+                "15 minutes",
+                "5 minutes",
+                "30 minutes",
+                "1 hour"
+              ],
+              "answer": 0,
+              "explain": "It is held at the same time and place each working day."
+            },
+            {
+              "type": "tf",
+              "statement": "The Daily Scrum must follow the three-question format",
+              "answer": false,
+              "explain": "Developers may use any structure, as long as it focuses on progress and produces a plan."
+            },
+            {
+              "type": "tf",
+              "statement": "The Daily Scrum is an event for the Developers",
+              "answer": true,
+              "explain": "Others attend as Developers only if they work on Sprint items."
+            }
+          ],
+          "items": [
+            {
+              "term": "Daily Scrum",
+              "definition": "A 15-minute daily event where Developers inspect progress toward the Sprint Goal and adapt their plan",
+              "english": "",
+              "example": "At the Daily Scrum, the team noticed the API work was falling behind.",
+              "emoji": "☀️"
+            },
+            {
+              "term": "Actionable Plan",
+              "definition": "A concrete plan for the next day of work, produced by the Daily Scrum",
+              "english": "",
+              "example": "They left the meeting with an actionable plan for testing the payment page.",
+              "emoji": "📝"
+            },
+            {
+              "term": "Re-planning",
+              "definition": "Adjusting the plan at any time during the day, not only at the Daily Scrum",
+              "english": "",
+              "example": "Re-planning after lunch helped them recover from a broken build.",
+              "emoji": "🔄"
+            }
+          ]
+        },
+        {
+          "title": "Review and Retrospective",
+          "intro": "The Sprint ends by inspecting the product with stakeholders, then inspecting how the team worked.",
+          "content": [
+            {
+              "title": "Sprint Review",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "The **Sprint Review** inspects the outcome of the Sprint and decides future adaptations. The Scrum Team presents the results to key stakeholders and discusses progress toward the long-term goal."
+                },
+                {
+                  "type": "text",
+                  "body": "Attendees review what was accomplished and what changed in the environment, then collaborate on what to do next. The Product Backlog may be adjusted."
+                },
+                {
+                  "type": "text",
+                  "body": "It is a **working session**, not just a presentation. The team should avoid limiting it to a demo."
+                },
+                {
+                  "type": "text",
+                  "body": "It is the second to last event, timeboxed to a maximum of **4 hours** for a one-month Sprint."
+                }
+              ]
+            },
+            {
+              "title": "Sprint Retrospective",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "The **Sprint Retrospective** plans ways to increase quality and effectiveness."
+                },
+                {
+                  "type": "text",
+                  "body": "The team inspects how the last Sprint went regarding individuals, interactions, processes, tools and its quality standard. It discusses what went well, what problems it met, and how they were or were not solved."
+                },
+                {
+                  "type": "text",
+                  "body": "The most helpful changes are addressed as soon as possible, and may even be added to the next Sprint's plan."
+                },
+                {
+                  "type": "text",
+                  "body": "It concludes the Sprint and is timeboxed to a maximum of **3 hours** for a one-month Sprint."
+                },
+                {
+                  "type": "table",
+                  "head": [
+                    "Event",
+                    "Inspects",
+                    "Timebox (one-month Sprint)"
+                  ],
+                  "rows": [
+                    [
+                      "Sprint Planning",
+                      "What to do next",
+                      "8 hours"
+                    ],
+                    [
+                      "Daily Scrum",
+                      "Daily progress",
+                      "15 minutes"
+                    ],
+                    [
+                      "Sprint Review",
+                      "The product outcome",
+                      "4 hours"
+                    ],
+                    [
+                      "Sprint Retrospective",
+                      "The way of working",
+                      "3 hours"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "type": "order",
+              "question": "Order the events inside a Sprint",
+              "tokens": [
+                "Sprint Planning",
+                "Daily Scrum",
+                "Sprint Review",
+                "Sprint Retrospective"
+              ],
+              "explain": "The Retrospective concludes the Sprint."
+            },
+            {
+              "type": "mcq",
+              "question": "Which event inspects how the team works: people, processes and tools?",
+              "options": [
+                "Sprint Retrospective",
+                "Sprint Review",
+                "Daily Scrum",
+                "Sprint Planning"
+              ],
+              "answer": 0,
+              "explain": "The Review inspects the product, the Retrospective the way of working."
+            },
+            {
+              "type": "tf",
+              "statement": "The Sprint Review is mainly a formal demo to get sign-off",
+              "answer": false,
+              "explain": "It is a working session with stakeholders, not just a presentation."
+            }
+          ],
+          "items": [
+            {
+              "term": "Sprint Review",
+              "definition": "The event where the team and stakeholders inspect the Sprint's outcome and decide future adaptations",
+              "english": "",
+              "example": "At the Sprint Review, customers tried the new search and suggested changes.",
+              "emoji": "🔎"
+            },
+            {
+              "term": "Working Session",
+              "definition": "A collaborative meeting where participants actively discuss and decide, rather than watch a presentation",
+              "english": "",
+              "example": "The review became a real working session when users started reordering priorities.",
+              "emoji": "🧑‍🤝‍🧑"
+            },
+            {
+              "term": "Sprint Retrospective",
+              "definition": "The event that concludes the Sprint, where the team plans ways to improve quality and effectiveness",
+              "english": "",
+              "example": "In the Sprint Retrospective, the team decided to automate its deployment.",
+              "emoji": "🪞"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4: Artifacts and Commitments",
+      "lessons": [
+        {
+          "title": "Artifacts and the Product Goal",
+          "intro": "Scrum has three artifacts. Each one comes with a commitment that gives it focus.",
+          "content": [
+            {
+              "title": "Artifacts and their commitments",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "Each Scrum **artifact** represents work or value. Artifacts are designed to maximize transparency, so everyone inspecting them sees the same information."
+                },
+                {
+                  "type": "text",
+                  "body": "Each artifact contains a commitment that provides a target to measure progress against. For the Product Backlog, that commitment is the Product Goal."
+                },
+                {
+                  "type": "text",
+                  "body": "The Sprint's plan and the usable result of the work are the other two artifacts. Each has its own commitment, as you will see in the next lesson."
+                }
+              ]
+            },
+            {
+              "title": "The Product Goal",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "The **Product Goal** describes a future state of the product and serves as a target for the Scrum Team to plan against. It is the long-term objective."
+                },
+                {
+                  "type": "text",
+                  "body": "The Product Goal lives in the Product Backlog, and the rest of the backlog emerges to define what will fulfill it."
+                },
+                {
+                  "type": "note",
+                  "body": "The team must fulfill or abandon one Product Goal before taking on the next."
+                }
+              ]
+            },
+            {
+              "title": "Refinement and readiness",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "**Refinement** is the ongoing act of breaking down Product Backlog items into smaller, more precise ones and adding details such as description, order and size."
+                },
+                {
+                  "type": "text",
+                  "body": "The Developers who will do the work are responsible for sizing. The Product Owner may help them understand and select trade-offs."
+                },
+                {
+                  "type": "text",
+                  "body": "An item is **ready** for selection in Sprint Planning when the team can complete it within one Sprint. Items usually reach this state through refinement."
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "What is the commitment for the Product Backlog?",
+              "options": [
+                "Product Goal",
+                "Sprint Goal",
+                "Capacity",
+                "The release date"
+              ],
+              "answer": 0,
+              "explain": "Each artifact has one commitment."
+            },
+            {
+              "type": "tf",
+              "statement": "A team must fulfill or abandon its Product Goal before starting the next one",
+              "answer": true,
+              "explain": "The team has one Product Goal at a time."
+            },
+            {
+              "type": "mcq",
+              "question": "Who is responsible for sizing Product Backlog items?",
+              "options": [
+                "The Developers who will do the work",
+                "The Product Owner",
+                "The Scrum Master",
+                "The stakeholders"
+              ],
+              "answer": 0,
+              "explain": "The Product Owner may help with trade-offs."
+            }
+          ],
+          "items": [
+            {
+              "term": "Artifact",
+              "definition": "A Scrum element representing work or value, designed to maximize transparency",
+              "english": "",
+              "example": "The Product Backlog is the artifact that the stakeholders check most often.",
+              "emoji": "🗂️"
+            },
+            {
+              "term": "Product Goal",
+              "definition": "The long-term objective describing a future state of the product, and the commitment of the Product Backlog",
+              "english": "",
+              "example": "The Product Goal is to become the easiest booking app for small clinics.",
+              "emoji": "🏔️"
+            },
+            {
+              "term": "Refinement",
+              "definition": "The ongoing activity of breaking items into smaller, clearer pieces and adding detail, order and size",
+              "english": "",
+              "example": "After refinement, the big \"reporting\" item became five small items.",
+              "emoji": "🔪"
+            },
+            {
+              "term": "Ready",
+              "definition": "Describes an item the team can complete within one Sprint, so it can be selected in planning",
+              "english": "",
+              "example": "Only items that are ready were brought to planning.",
+              "emoji": "🚦"
+            }
+          ]
+        },
+        {
+          "title": "Sprint Backlog, Increment, and Done",
+          "intro": "The plan for the Sprint, the value it produces, and the quality bar that decides what counts.",
+          "content": [
+            {
+              "title": "Three artifacts, three commitments",
+              "blocks": [
+                {
+                  "type": "table",
+                  "head": [
+                    "Artifact",
+                    "Commitment"
+                  ],
+                  "rows": [
+                    [
+                      "Product Backlog",
+                      "Product Goal"
+                    ],
+                    [
+                      "Sprint Backlog",
+                      "Sprint Goal"
+                    ],
+                    [
+                      "Increment",
+                      "Definition of Done"
+                    ]
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "The Sprint Backlog",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "The **Sprint Backlog** is made of the Sprint Goal (why), the selected Product Backlog items (what), and an actionable plan for delivering the work (how)."
+                },
+                {
+                  "type": "text",
+                  "body": "It is a plan by and for the Developers: a highly visible, real-time picture of the work they plan to do during the Sprint. It is updated throughout the Sprint as more is learned."
+                },
+                {
+                  "type": "text",
+                  "body": "Its commitment is the Sprint Goal. The goal stays fixed, while the scope needed to reach it can change, in collaboration with the Product Owner."
+                }
+              ]
+            },
+            {
+              "title": "The Increment",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "An **Increment** is a concrete stepping stone toward the Product Goal. Each one is additive to all prior Increments and thoroughly verified, so all Increments work together."
+                },
+                {
+                  "type": "text",
+                  "body": "To provide value, it must be usable. Several Increments may be created within a Sprint, and one may be delivered to stakeholders before the Sprint ends."
+                },
+                {
+                  "type": "note",
+                  "body": "The Sprint Review should never be considered a gate to releasing value."
+                }
+              ]
+            },
+            {
+              "title": "The Definition of Done",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "The **Definition of Done** is a formal description of the state of the Increment when it meets the quality measures required for the product. The moment an item meets it, an Increment is born."
+                },
+                {
+                  "type": "text",
+                  "body": "If an item does not meet it, the item cannot be released or presented at the Sprint Review, and it returns to the Product Backlog for future consideration."
+                },
+                {
+                  "type": "text",
+                  "body": "If the organization has a standard Definition of Done, every team must follow it as a minimum. Several teams on the same product must share one Definition of Done."
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "type": "tf",
+              "statement": "The Sprint Goal stays fixed while the scope of work can be renegotiated",
+              "answer": true,
+              "explain": "Flexibility in scope protects the goal."
+            },
+            {
+              "type": "tf",
+              "statement": "An Increment can only be released after the Sprint Review",
+              "answer": false,
+              "explain": "An Increment may be delivered before the Sprint ends. The Review is not a release gate."
+            },
+            {
+              "type": "mcq",
+              "question": "A feature is coded but untested, and testing is in the Definition of Done. What happens at the end of the Sprint?",
+              "options": [
+                "It returns to the Product Backlog and is not presented",
+                "It is presented as nearly done",
+                "It is released anyway",
+                "The Sprint is extended"
+              ],
+              "answer": 0,
+              "explain": "Only work that meets the Definition of Done counts."
+            }
+          ],
+          "items": [
+            {
+              "term": "Sprint Backlog",
+              "definition": "The Sprint Goal, the selected items and the plan to deliver them: a plan by and for the Developers",
+              "english": "",
+              "example": "The Developers updated the Sprint Backlog when they discovered a new task.",
+              "emoji": "📌"
+            },
+            {
+              "term": "Increment",
+              "definition": "A concrete, usable, verified step toward the Product Goal, additive to all prior ones",
+              "english": "",
+              "example": "The team delivered an Increment with online booking in the middle of the Sprint.",
+              "emoji": "📦"
+            },
+            {
+              "term": "Definition of Done",
+              "definition": "The formal description of the quality an Increment must meet, and the commitment for the Increment",
+              "english": "",
+              "example": "Their Definition of Done requires code review, tests and updated user help.",
+              "emoji": "✅"
+            }
+          ]
+        },
+        {
+          "title": "Tracking Progress and the Whole Framework",
+          "intro": "How teams forecast progress, and why Scrum only works as a whole.",
+          "content": [
+            {
+              "title": "Forecasting tools",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "Various practices exist to forecast progress, such as a **burn-down chart**, a **burn-up chart**, or a **cumulative flow** diagram."
+                },
+                {
+                  "type": "table",
+                  "head": [
+                    "Tool",
+                    "Shows"
+                  ],
+                  "rows": [
+                    [
+                      "Burn-down Chart",
+                      "Work remaining, falling over time"
+                    ],
+                    [
+                      "Burn-up Chart",
+                      "Work completed, rising toward a target"
+                    ],
+                    [
+                      "Cumulative Flow",
+                      "How many items sit in each state over time"
+                    ]
+                  ]
+                },
+                {
+                  "type": "note",
+                  "body": "These tools are useful, but they do not replace empiricism. In complex environments, the future is unknown, and only what has already happened can be used for forward-looking decisions."
+                }
+              ]
+            },
+            {
+              "title": "Scrum as a whole",
+              "blocks": [
+                {
+                  "type": "text",
+                  "body": "The framework is free and described fully in the Scrum Guide. Its roles, events, artifacts and rules are designed to work together."
+                },
+                {
+                  "type": "text",
+                  "body": "Implementing only parts of it is possible, but the result is not Scrum. Scrum exists only in its entirety, and it works well as a container for other techniques, methods and practices. A burn-down chart is one example of a practice that fits inside it."
+                },
+                {
+                  "type": "text",
+                  "body": "Congratulations: you have covered the whole 2020 Scrum Guide. Keep reviewing daily so the terms stay fresh."
+                }
+              ]
+            }
+          ],
+          "quiz": [
+            {
+              "type": "mcq",
+              "question": "Which chart shows the work remaining falling over time?",
+              "options": [
+                "Burn-down Chart",
+                "Burn-up Chart",
+                "Cumulative Flow",
+                "Product Goal"
+              ],
+              "answer": 0,
+              "explain": "Remaining work goes down toward zero."
+            },
+            {
+              "type": "tf",
+              "statement": "Forecasting charts do not replace empiricism",
+              "answer": true,
+              "explain": "Only what has already happened should guide forward-looking decisions."
+            },
+            {
+              "type": "tf",
+              "statement": "Using only Daily Scrums and a backlog still counts as Scrum",
+              "answer": false,
+              "explain": "Scrum exists only in its entirety. Using parts of it is not Scrum."
+            }
+          ],
+          "items": [
+            {
+              "term": "Burn-down Chart",
+              "definition": "A chart showing the amount of work remaining, which should fall over time",
+              "english": "",
+              "example": "The burn-down chart showed they would finish two days early.",
+              "emoji": "📉"
+            },
+            {
+              "term": "Burn-up Chart",
+              "definition": "A chart showing completed work rising toward a target, making scope changes visible",
+              "english": "",
+              "example": "The burn-up chart revealed that new scope kept moving the target.",
+              "emoji": "📈"
+            },
+            {
+              "term": "Cumulative Flow",
+              "definition": "A diagram showing how many items are in each state over time, revealing bottlenecks",
+              "english": "",
+              "example": "The cumulative flow diagram showed work piling up in testing.",
+              "emoji": "🌊"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
